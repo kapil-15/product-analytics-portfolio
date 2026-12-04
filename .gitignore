@@ -38,6 +38,9 @@ htmlcov/
 credentials.json
 secrets.json
 
+# Local Git credentials
+.git-credentials
+
 # Logs and temporary files
 *.log
 *.tmp
