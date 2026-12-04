@@ -1,0 +1,71 @@
+
+cat > .gitignore <<'EOF'
+# ==========================================
+# Product Analytics Portfolio - Git Ignore
+# ==========================================
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python packaging - generated outputs only
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# SQL client and database temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js tooling (if introduced later)
+node_modules/
+
+# Local documentation exports and temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.bak
+*.swp
+
+EOF
